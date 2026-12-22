@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pemesanan | Cetakkampus</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span class="squares">🟦🟨🟪</span>Cetakkampus
+        </a>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="layanan.html">Layanan & Harga</a>
+            <a class="active" href="pemesanan.html">Pemesanan</a>
+            <a href="status.html">Status</a>
+            <a href="kontak.html">Lokasi & Kontak</a>
+            <link rel="stylesheet" href="style.css">
+            <script src="script.js" defer></script>
+        </nav>
+    </header>
+
+    <main class="content order">
+        <h1>Pemesanan</h1>
+
+        <div class="order-layout">
+            <form id="orderForm">
+                <h2>1. Data Pemesan</h2>
+
+                <label>Nama Lengkap
+                    <input required name="nama" autocomplete="name">
+                </label>
+
+                <label>No WhatsApp
+                    <input required name="wa" type="tel" inputmode="tel">
+                </label>
+
+                <h2>2. Unggah Dokumen</h2>
+
+                <label class="upload">
+                    Klik Untuk Memilih File
+                    <small>PDF, DOCX, JPG, PNG</small>
+                    <input id="file" type="file"
+                           accept=".pdf,.docx,.jpg,.jpeg,.png" required>
+                </label>
+
+                <p id="filename" class="file-info"></p>
+
+                <h2>3. Pilihan Cetak</h2>
+
+                <div class="options">
+                    <label>
+                        <input type="radio" name="jenis" value="250" checked>
+                        <span>Fotocopy<small>Rp250/hal</small></span>
+                    </label>
+
+                    <label>
+                        <input type="radio" name="jenis" value="500">
+                        <span>Print Hitam Putih<small>Rp500/hal</small></span>
+                    </label>
+
+                    <label>
+                        <input type="radio" name="jenis" value="1500">
+                        <span>Print Warna<small>Rp1.500/hal</small></span>
+                    </label>
+                </div>
+
+                <div class="fields">
+                    <label>Jumlah Halaman
+                        <input id="halaman" type="number"
+                               min="1" max="10000" value="1" required>
+                    </label>
+
+                    <label>Rangkap
+                        <input id="rangkap" type="number"
+                               min="1" max="1000" value="1" required>
+                    </label>
+
+                    <label>Finishing
+                        <select id="finishing">
+                            <option value="0">Tanpa Finishing</option>
+                            <option value="500">Staples</option>
+                            <option value="5000">Jilid Mika</option>
+                            <option value="10000">Jilid Spiral</option>
+                        </select>
+                    </label>
+                </div>
+
+                <button type="submit" class="button dark">
+                    Pesan Sekarang
+                </button>
+
+                <p class="notice" id="notice" aria-live="polite"></p>
+            </form>
+
+            <aside class="estimate">
+                <h2>Estimasi Biaya</h2>
+                <div id="typeText">Fotocopy</div>
+                <div id="finishText">Tanpa finishing</div>
+                <div id="qtyText">1 halaman × 1 rangkap</div>
+                <hr>
+                <strong id="total">Rp250</strong>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <span>
+            CetakKampus • Fotokopi & printing untuk mahasiswa UNJ, Rawamangun.
+        </span>
+        <span>Kelompok 2 • PTIK FT UNJ</span>
+    </footer>
+</body>
+</html>
